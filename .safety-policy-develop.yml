@@ -110,6 +110,44 @@ security:
             reason: Fixed nltk version 3.9.4 requires Python>=3.10 and is used there
         SFTY-20260902-58666:
             reason: Fixed nltk version 3.10.3 requires Python>=3.10 and is used there
+        SFTY-20260908-78718:
+            reason: Fixed nltk version 3.9.3 requires Python>=3.10 and is used there
+        SFTY-20260908-21917:
+            reason: Fixed nltk version 3.9.3 requires Python>=3.10 and is used there
+        SFTY-20260908-33140:
+            reason: Fixed nltk version 3.9.2 requires Python>=3.10 and is used there
+        SFTY-20260908-92033:
+            reason: Fixed nltk version 3.10.2 requires Python>=3.10 and is used there
+        SFTY-20260908-69359:
+            reason: Fixed nltk version 3.10.2 requires Python>=3.10 and is used there
+        SFTY-20260908-67392:
+            reason: Fixed nltk version 3.10.2 requires Python>=3.10 and is used there
+        SFTY-20260908-33687:
+            reason: Fixed nltk version 3.10.2 requires Python>=3.10 and is used there
+        SFTY-20260908-76797:
+            reason: Fixed nltk version 3.10.2 requires Python>=3.10 and is used there
+        SFTY-20260908-61270:
+            reason: Fixed nltk version 3.10.2 requires Python>=3.10 and is used there
+        SFTY-20260908-82787:
+            reason: Fixed nltk version 3.10.2 requires Python>=3.10 and is used there
+        SFTY-20260908-36021:
+            reason: Fixed nltk version 3.9.4 requires Python>=3.10 and is used there
+        SFTY-20260908-91145:
+            reason: Fixed nltk version 3.9.4 requires Python>=3.10 and is used there
+        SFTY-20260908-96400:
+            reason: Fixed nltk version 3.9.4 requires Python>=3.10 and is used there
+        SFTY-20260908-90243:
+            reason: Fixed nltk version 3.9.4 requires Python>=3.10 and is used there
+        SFTY-20260918-79260:
+            reason: Fixed anyio version 4.14.2 requires Python>=3.10 and is used there
+        SFTY-20260918-29114:
+            reason: Fixed anyio version 4.14.2 requires Python>=3.10 and is used there
+        SFTY-20260918-16338:
+            reason: Fixed anyio version 4.14.2 requires Python>=3.10 and is used there
+        SFTY-20260818-17580:
+            reason: Fixed joserfc version 1.7.2 requires Python>=3.10 and is used there
+        SFTY-20261017-72390:
+            reason: Fixed filelock version 4.2.0 requires Python>=3.11
 
 
     # Continue with exit code 0 when vulnerabilities are found.
